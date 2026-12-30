@@ -671,6 +671,17 @@
       border: 1px solid var(--border);
     }
 
+    .books-subhead {
+      color: var(--text-dim);
+      font-size: 1.09rem;
+      letter-spacing: 1px;
+      margin: 0 0 0.8rem;
+    }
+
+    .books-recent {
+      margin-bottom: 2rem;
+    }
+
     .book-item {
       background: var(--bg);
       padding: 1.5rem;
@@ -1126,6 +1137,14 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
+      .books-recent {
+        grid-template-columns: none;
+        grid-auto-flow: column;
+        grid-auto-columns: 44%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+
       .podcast-grid {
         grid-template-columns: 1fr;
       }
@@ -1491,6 +1510,40 @@
         <h2 class="section-title" data-i18n="section-books">书籍</h2>
         <div class="section-line"></div>
       </div>
+      <div class="books-subhead" data-i18n="books-recent">近期阅读</div>
+      <div class="books-grid books-recent">
+        <a class="book-item" href="https://book.douban.com/subject/37656881/" target="_blank">
+          <img class="book-cover" loading="lazy" decoding="async" src="media/books/apple-first-50.jpg" alt="Apple: The First 50 Years">
+          <div class="book-title" data-i18n="hr-1-title">Apple: The First 50 Years</div>
+          <div class="book-author" data-i18n="hr-1-author">David Pogue</div>
+          <div class="book-tag tag" data-i18n="btag-tech">科技</div>
+        </a>
+        <a class="book-item" href="https://book.douban.com/subject/38392258/" target="_blank">
+          <img class="book-cover" loading="lazy" decoding="async" src="media/books/book-of-elon.jpg" alt="The Book of Elon">
+          <div class="book-title" data-i18n="hr-2-title">The Book of Elon</div>
+          <div class="book-author" data-i18n="hr-2-author">Eric Jorgenson</div>
+          <div class="book-tag tag" data-i18n="btag-bio">传记</div>
+        </a>
+        <a class="book-item" href="https://book.douban.com/subject/37252220/" target="_blank">
+          <img class="book-cover" loading="lazy" decoding="async" src="media/books/brief-history-intelligence.jpg" alt="智能简史">
+          <div class="book-title" data-i18n="hr-3-title">智能简史</div>
+          <div class="book-author" data-i18n="hr-3-author">麦克斯·班尼特</div>
+          <div class="book-tag tag" data-i18n="btag-tech">科技</div>
+        </a>
+        <a class="book-item" href="https://book.douban.com/subject/26184242/" target="_blank">
+          <img class="book-cover" loading="lazy" decoding="async" src="media/books/beginning-of-infinity.jpg" alt="无穷的开始">
+          <div class="book-title" data-i18n="hr-4-title">无穷的开始</div>
+          <div class="book-author" data-i18n="hr-4-author">David Deutsch</div>
+          <div class="book-tag tag" data-i18n="btag-phil">哲学</div>
+        </a>
+        <a class="book-item" href="https://book.douban.com/subject/6556296/" target="_blank">
+          <img class="book-cover" loading="lazy" decoding="async" src="media/books/asian-godfathers.jpg" alt="亚洲教父">
+          <div class="book-title" data-i18n="hr-5-title">亚洲教父</div>
+          <div class="book-author" data-i18n="hr-5-author">乔·史塔威尔</div>
+          <div class="book-tag tag" data-i18n="btag-biz">商业</div>
+        </a>
+      </div>
+      <div class="books-subhead" data-i18n="books-top">Top 10</div>
       <div class="books-grid">
         <a class="book-item" href="https://book.douban.com/subject/6798611/" target="_blank">
           <img class="book-cover" loading="lazy" decoding="async" src="media/books/steve-jobs.jpg" alt="史蒂夫·乔布斯传">
@@ -1930,6 +1983,20 @@
         'btag-pol': 'Politics',
         'btag-econ': 'Economics',
         'btag-sci': 'Science',
+        'hr-1-title': 'Apple: The First 50 Years',
+        'hr-1-author': 'David Pogue',
+        'hr-2-title': 'The Book of Elon',
+        'hr-2-author': 'Eric Jorgenson',
+        'hr-3-title': 'A Brief History of Intelligence',
+        'hr-3-author': 'Max Bennett',
+        'hr-4-title': 'The Beginning of Infinity',
+        'hr-4-author': 'David Deutsch',
+        'hr-5-title': 'Asian Godfathers',
+        'hr-5-author': 'Joe Studwell',
+        'books-recent': 'Recently Read',
+        'books-top': 'Top 10',
+        'btag-tech': 'Tech',
+        'btag-phil': 'Philosophy',
         'hp-0-title': 'EP16 Our 2026: A Runaway AI World, Wish-Driven Programming, and Finding an Unchanging Core',
         'hp-1-title': 'EP15 Agentic Life Six Months On, Computer Use, and AI Hardware',
         'hp-2-title': 'EP14 How Agents Work, Claude Code, and Agentic Life',
@@ -2035,6 +2102,20 @@
         'btag-pol': '政治',
         'btag-econ': '经济',
         'btag-sci': '科学',
+        'hr-1-title': 'Apple: The First 50 Years',
+        'hr-1-author': 'David Pogue',
+        'hr-2-title': 'The Book of Elon',
+        'hr-2-author': 'Eric Jorgenson',
+        'hr-3-title': '智能简史',
+        'hr-3-author': '麦克斯·班尼特',
+        'hr-4-title': '无穷的开始',
+        'hr-4-author': 'David Deutsch',
+        'hr-5-title': '亚洲教父',
+        'hr-5-author': '乔·史塔威尔',
+        'books-recent': '近期阅读',
+        'books-top': 'Top 10',
+        'btag-tech': '科技',
+        'btag-phil': '哲学',
         'hp-0-title': 'EP16 聊聊我们的2026：失速的 AI 世界、许愿式编程与寻找不变的内核',
         'hp-1-title': 'EP15 半年后的 Agentic Life、Computer Use 与 AI 硬件',
         'hp-2-title': 'EP14 Agent 原理、Claude Code、与 Agentic Life',
